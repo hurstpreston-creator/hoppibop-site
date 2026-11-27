@@ -20,13 +20,13 @@
       <header class="policy-heading">
         <p class="eyebrow">Privacy</p>
         <h1>Hoppibop Privacy Policy</h1>
-        <p class="effective-date"><strong>Effective date:</strong> November 18, 2026</p>
+        <p class="effective-date"><strong>Effective date:</strong> November 27, 2026</p>
       </header>
 
       <section aria-labelledby="overview">
         <h2 id="overview">Overview</h2>
         <p>Hoppibop is an arcade hopping game for iPhone. This policy explains what information the app handles, what remains on your device, and when Apple or Google services may process information.</p>
-        <p>Hoppibop does not operate its own user-account system or game-data server. Most gameplay information is stored locally on your device. Some features use Apple services, and optional rewarded advertising uses Google services as described below.</p>
+        <p>Hoppibop does not operate its own user-account system or game-data server. Most gameplay information is stored locally on your device. Apple services support optional features such as iCloud backups and Game Center. Google services handle advertising privacy choices and optional rewarded ads as described below.</p>
       </section>
 
       <section aria-labelledby="local-data">
@@ -35,12 +35,19 @@
         <ul>
           <li>scores, levels, run history, milestones, and leaderboard-ready score totals;</li>
           <li>unlocked and selected characters, cosmetics, worlds, mastery progress, favorites, and onboarding progress;</li>
+          <li>Sanctuary progress, including Sparks, buildings, resident housing, and decorations;</li>
           <li>virtual-currency balances, rewards, login-reward progress, and summon history;</li>
           <li>settings such as sound, haptics, motion, and other gameplay preferences;</li>
           <li>purchase entitlements and local records used to prevent duplicate grants; and</li>
           <li>the local calendar day and successful-reward count used to enforce the rewarded-ad daily limit.</li>
         </ul>
         <p>This information is stored using iOS app storage, including app-support files and preferences. Hoppibop does not transmit the full local save file to a Hoppibop-operated server.</p>
+      </section>
+
+      <section aria-labelledby="icloud-backup">
+        <h2 id="icloud-backup">Private iCloud player backup and recovery</h2>
+        <p>When iCloud is available, Hoppibop backs up your game progress to a private area of your iCloud account. The backup can include characters and cosmetics, progress and preferences, currency and reward balances, in-game purchase fulfillment records, and Sanctuary development. Hoppibop uses this data to restore your progress on a compatible installation when you choose Restore Game Progress. Your player backup is private to your iCloud account. Starting fresh, resetting progress on one device or deleting the app can leave an existing iCloud backup available for recovery.</p>
+        <p>Progress can include scores, levels, quests, mastery, and equipped trails or companions. Sanctuary development can include your Sparks wallet, village progress, resident housing, and decorations. Settings &gt; Game Data shows your last successful backup and lets you choose Back Up Now. Recovery uses the last successful backup. Progress saved only on the original device may be newer. Restore Purchases is a separate StoreKit feature for eligible permanent purchases. Finished consumable purchases are recovered through their saved balances and fulfillment records when those records are included in the backup.</p>
       </section>
 
       <section aria-labelledby="game-center">
@@ -53,6 +60,12 @@
         <h2 id="leaderboard-appearance">Your leaderboard character</h2>
         <p>When you are signed in to Game Center and iCloud, Hoppibop can publish your selected profile character and skin to Apple's CloudKit so other players can see that appearance beside your leaderboard entries. The public record contains character and skin identifiers, a format version, and an assigned profile identifier. Hoppibop can include that identifier with a Game Center score so the game can find the matching appearance.</p>
         <p>Hoppibop also keeps private CloudKit records in your iCloud account to recover the same profile identifier across devices and reinstalls. It derives the private account link from your Game Center and iCloud identifiers. You can change the displayed character and skin through your in-game profile. Resetting the local game or deleting the app leaves these cloud records in place.</p>
+        <p>The public record is limited to your selected leaderboard appearance and the information needed to locate and interpret it. Progression, balances, ownership, and Sanctuary development belong to the private player backup. The appearance found through a leaderboard entry can be associated with the Game Center identity shown on that entry.</p>
+      </section>
+
+      <section aria-labelledby="sanctuary-photos">
+        <h2 id="sanctuary-photos">Sanctuary photos</h2>
+        <p>Hoppibop can create a picture of your Sanctuary. If you choose Save to Photos, Hoppibop asks iOS for add-only access and saves that picture to your photo library if you permit it. The app cannot use this permission to read or browse your existing photos. You can also choose Share to send the picture through the iOS share sheet. A saved or shared picture is handled by Photos or the destination you choose, including any iCloud Photos sync you have enabled. Player backup does not include these picture files.</p>
       </section>
 
       <section aria-labelledby="purchases">
@@ -69,31 +82,31 @@
 
       <section aria-labelledby="google-services">
         <h2 id="google-services">Google Mobile Ads and privacy choices</h2>
-        <p>Optional rewarded ads are provided through the Google Mobile Ads SDK. Hoppibop also uses Google's User Messaging Platform (UMP) to request and manage consent or privacy choices where applicable. Hoppibop gates Google ad requests using UMP's <code>canRequestAds</code> status. When UMP indicates that privacy options are required, the app provides a Privacy Choices control in Settings.</p>
-        <p>Depending on your region, device settings, Google configuration, and privacy choices, Google and its advertising partners may process information such as IP address, device or app identifiers, ad interactions, diagnostic information, consent signals, and information used to deliver, limit, measure, or prevent fraud involving ads. Hoppibop configures Google's maximum ad content rating as G. That setting limits ad content; it does not mean Google receives no information, that ads are anonymous, or that the app is classified as child-directed.</p>
+        <p>Optional rewarded ads are provided through the Google Mobile Ads SDK. Hoppibop also uses Google's User Messaging Platform (UMP) to request and manage consent or privacy choices where applicable. Hoppibop checks UMP on launch, including when you choose never to watch an ad. The app requests ads only when UMP says requests are permitted. When UMP makes privacy options available, use Settings &gt; Privacy Choices to change a choice, withdraw consent, or exercise applicable advertising opt-outs. After you open Privacy Choices, Hoppibop discards any previously loaded ad. Depending on regional rules and your choices, Google may still be able to deliver ads with restricted data use.</p>
+        <p>Depending on your region, device settings, Google configuration, and privacy choices, Google and its advertising partners may process information such as IP address, approximate location derived from IP address, device or app identifiers, ad and app interactions, diagnostic and performance information, and consent signals. This information can support ad delivery, measurement, frequency limits, and fraud prevention. Hoppibop configures Google's maximum ad content rating as G, which limits the content of eligible ads.</p>
         <p>For details, see <a href="https://policies.google.com/privacy" rel="external">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" rel="external">Google's advertising and data information</a>.</p>
       </section>
 
       <section aria-labelledby="tracking">
         <h2 id="tracking">Tracking and advertising identifiers</h2>
-        <p>Hoppibop does not currently present Apple's App Tracking Transparency prompt, and the app's own code does not deliberately add behavioral tracking or directly request access to the advertising identifier (IDFA). Hoppibop does not make the broader claim that third-party services collect no information. Google Mobile Ads and UMP may process information under Google's policies, applicable law, platform restrictions, SDK configuration, and your available consent or privacy choices.</p>
+        <p>Hoppibop does not present Apple's App Tracking Transparency prompt or directly request access to Apple's advertising identifier (IDFA). Google Mobile Ads and UMP may process the other data described above according to platform restrictions, regional rules, the advertising configuration, and your available privacy choices.</p>
       </section>
 
       <section aria-labelledby="other-services">
         <h2 id="other-services">Other data and third-party services</h2>
-        <p>The current app code does not include a production third-party analytics or crash-reporting service. It does not create Hoppibop accounts, accept user-generated content, or request access to contacts, precise location, the camera, microphone, photo library, or push notifications.</p>
+        <p>Hoppibop does not integrate a separate analytics or crash-reporting service. The Google advertising and consent services can process diagnostic and performance data as described above. Hoppibop does not create Hoppibop accounts or receive Sanctuary photos through a Hoppibop-operated service. The app does not request access to contacts, precise location, the camera, microphone, or push notifications. iOS motion access supports tilt steering in Starfall.</p>
         <p>The principal third-party services currently integrated are Apple Game Center, Apple CloudKit, Apple StoreKit, Google Mobile Ads, and Google UMP. Apple and Google process information under their own policies and act independently for portions of their services.</p>
       </section>
 
       <section aria-labelledby="children">
         <h2 id="children">Children's privacy and audience</h2>
-        <p>Hoppibop may be enjoyed by a broad audience, but this policy does not describe the app as specifically directed to children. Audience classifications, parental controls, and advertising treatment are handled through applicable platform and provider settings. The G maximum ad content rating is an ad-content setting and is not an age classification or legal certification.</p>
+        <p>Hoppibop is designed as a family-friendly game. Parents and guardians can use Apple’s family and device settings to manage purchases and access to features such as Game Center. For questions about a child’s information or to request its deletion where applicable, use the contact below.</p>
         <p>Hoppibop does not knowingly ask users to submit names, email addresses, messages, photos, or other user-generated content to a Hoppibop-operated service. Parents or guardians with a privacy concern may use the contact information below.</p>
       </section>
 
       <section aria-labelledby="retention">
         <h2 id="retention">Data retention</h2>
-        <p>Local gameplay and settings data generally remain on the device until you reset the relevant data, delete the app, or iOS removes the data. Some purchase records may be retained locally for reliable fulfillment and may also remain in Apple's transaction systems. Game Center, StoreKit, Google Mobile Ads, and UMP information is retained by Apple or Google according to their respective policies and legal obligations.</p>
+        <p>Local gameplay and settings data generally remain on the device until you reset the relevant data, delete the app, or iOS removes the data. Some purchase records may be retained locally for reliable fulfillment and may also remain in Apple's transaction systems. An existing private iCloud backup or leaderboard appearance record can remain after you reset or uninstall the game. A later successful backup can replace the earlier snapshot. Saved Sanctuary photos remain in Photos until you delete them there, subject to your Photos and sync settings. Apple and Google retain data handled by their services according to their policies and legal obligations.</p>
       </section>
 
       <section aria-labelledby="security">
@@ -105,10 +118,10 @@
         <h2 id="choices">Your privacy choices</h2>
         <ul>
           <li>You can choose not to watch optional rewarded ads.</li>
-          <li>Where required, use <strong>Settings &gt; Privacy Choices</strong> in Hoppibop to review choices presented by Google UMP.</li>
+          <li>Where available, use <strong>Settings &gt; Privacy Choices</strong> to change or withdraw advertising consent or use the applicable opt-out. Changes apply to future processing under the selected settings.</li>
           <li>You can manage Game Center through your Apple and device settings.</li>
           <li>You can use the app's purchase-restoration features and manage purchases through Apple.</li>
-          <li>You can reset available in-app data or delete the app to remove its local app data, subject to iOS behavior and records retained independently by Apple or Google.</li>
+          <li>You can reset available in-app data or delete the app to remove local app data, subject to iOS behavior. Manage access and storage for iCloud and Photos through your Apple Account and device settings. Use the contact below to ask about deletion or other privacy rights, including for records that can remain after a local reset. Apple and Google provide their own privacy request tools for information they control.</li>
         </ul>
       </section>
 
@@ -124,7 +137,7 @@
 
       <section aria-labelledby="contact">
         <h2 id="contact">Contact</h2>
-        <p>For privacy or support questions, email <strong>support.hoppibop@gmail.com</strong>.</p>
+        <p>For privacy, deletion, or support requests, email <a href="mailto:support.hoppibop@gmail.com">support.hoppibop@gmail.com</a>. We use the information you provide in a support request to respond to it.</p>
       </section>
     </article>
   </main>
