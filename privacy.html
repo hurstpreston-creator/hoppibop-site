@@ -46,9 +46,9 @@
 
       <section aria-labelledby="age-assurance">
         <h2 id="age-assurance">Age checks and age-appropriate features</h2>
-        <p>On supported versions of iOS, Hoppibop uses Apple’s Declared Age Range feature when Apple requires an age check. Apple controls the prompt and family sharing settings. Where Apple does not require a check, choosing the optional Fortune ad can prompt you to share whether you are 18 or older. You can decline that optional check and continue playing. Hoppibop does not ask for your birth date, identity documents, or a Hoppibop account.</p>
+        <p>On supported versions of iOS, Hoppibop uses Apple’s Declared Age Range feature when Apple requires an age check. Apple controls the prompt and family sharing settings. Where Apple does not require a check, either rewarded-ad offer can provide an optional Apple age check for ad privacy choices. You can decline that check and continue playing. Hoppibop does not ask for your birth date, identity documents, or a Hoppibop account.</p>
         <p>Hoppibop uses Apple’s response on your device only to apply age-related safeguards and compliance rules. It discards the returned range after deciding which safeguards apply. The app keeps the resulting feature-access state in memory for the session and does not write Apple’s response to your save, iCloud, or logs. Hoppibop does not send age-range information to Google or any other service.</p>
-        <p>Rewarded ads, Google’s advertising consent services and the tracking permission prompt are unavailable when Hoppibop knows the player is under 18. The Fortune ad requires an adult result. In sessions where Apple does not require an age check, the Shop’s Glow Drops offer can still be available if the player has not been identified as under 18 and applicable privacy choices permit ads. A pending or unresolved required check prevents new purchases and limits online features. Children under 13 and sessions without an eligible age-policy result cannot use Game Center, public leaderboard appearances, or private iCloud player backup and recovery. Ordinary gameplay and locally saved progress remain available.</p>
+        <p>A pending or unresolved required age check prevents new purchases and limits online features. Children under 13 and sessions without an eligible age-policy result cannot use Game Center, public leaderboard appearances, or private iCloud player backup and recovery. Ordinary gameplay and locally saved progress remain available. The advertising rules are described below.</p>
       </section>
 
       <section aria-labelledby="icloud-backup">
@@ -84,19 +84,19 @@
       <section aria-labelledby="rewarded-ads">
         <h2 id="rewarded-ads">Optional rewarded advertising</h2>
         <p>Hoppibop offers two optional rewarded ads in eligible sessions. In Summon &gt; Fortune, you can earn 5 Fortune for a completed ad. In Shop &gt; Get Glow Drops, you can earn 5 Glow Drops for a completed ad. Each offer allows up to two successful rewards per local calendar day. The app tracks the day and successful reward count separately for each offer in your game progress.</p>
-        <p>You choose whether to watch each rewarded ad. Ordinary gameplay remains available if you skip both offers.</p>
+        <p>Select <strong>Allow Rewarded Ads</strong> to enable the offers for the current session. You choose whether to watch each ad, and you can keep playing if you skip both offers. Use <strong>Settings &gt; Turn Off Rewarded Ads</strong> to withdraw your choice for the session. You can also report an inappropriate ad from Settings.</p>
       </section>
 
       <section aria-labelledby="google-services">
         <h2 id="google-services">Google Mobile Ads and privacy choices</h2>
-        <p>Optional rewarded ads are provided through the Google Mobile Ads SDK. Hoppibop also uses Google's User Messaging Platform (UMP) to request and manage consent or privacy choices where applicable. Hoppibop checks UMP at launch for eligible sessions, including when you choose never to watch an ad. The app requests ads only when the session is eligible and UMP says requests are permitted. When UMP makes regional privacy options available to an eligible session, use Settings &gt; Privacy Choices to change a choice, withdraw consent, or exercise applicable advertising opt-outs. After you open Privacy Choices, Hoppibop discards any previously loaded ad. Depending on regional rules and your choices, Google may still be able to deliver ads with restricted data use.</p>
-        <p>Depending on your region, device settings, Google configuration, and privacy choices, Google and its advertising partners may process information such as IP address, approximate location derived from IP address, device or app identifiers, ad and app interactions, diagnostic and performance information, and consent signals. This information can support ad delivery, measurement, frequency limits, and fraud prevention. Hoppibop configures Google's maximum ad content rating as G, which limits the content of eligible ads.</p>
+        <p>Google provides optional rewarded ads through Google Mobile Ads. After you choose to allow rewarded ads, Hoppibop uses Google’s User Messaging Platform (UMP) where applicable to check regional requirements and manage privacy choices. The app requests ads only when the session and applicable choices permit them. You can use <strong>Settings &gt; Privacy Choices</strong> where available to change or withdraw a choice or exercise an applicable opt-out. Changing the advertising permission discards previously loaded ads for future viewing.</p>
+        <p>Depending on applicable choices and delivery settings, Google and eligible advertising recipients may process IP addresses, approximate location inferred from IP addresses, device or app identifiers, ad and app interactions, diagnostic and performance information, and consent signals. These data can support delivery, measurement, frequency limits, and fraud prevention. Ad delivery can use device storage where permitted. Hoppibop sets Google’s maximum ad content rating to G and uses ten sensitive-category blocks.</p>
         <p>For details, see <a href="https://policies.google.com/privacy" rel="external">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" rel="external">Google's advertising and data information</a>.</p>
       </section>
 
       <section aria-labelledby="tracking">
         <h2 id="tracking">Tracking and advertising identifiers</h2>
-        <p>In eligible sessions where regional advertising choices allow it, Hoppibop uses Apple’s native App Tracking Transparency prompt to let you choose whether Google can link information from Hoppibop, such as your device’s advertising identifier (IDFA), with information from other companies’ apps and websites to measure advertising. Hoppibop disables ad personalization and Google’s publisher first-party ID. Hoppibop requests Google Limited Ads when tracking permission or applicable regional privacy conditions do not allow standard ads. Google and its advertising partners may still process information needed to serve, report on, and protect ads from fraud. You earn the same Fortune or Glow Drops for a completed rewarded ad regardless of your tracking choice. Ordinary gameplay remains available under either choice.</p>
+        <p>Hoppibop offers Apple’s App Tracking Transparency prompt only to adults whose regional settings allow it. Eligible adults can separately choose <strong>Personalize Rewarded Ads</strong> for the session. Personalization requires applicable Google privacy choices and Apple tracking authorization. Protected ads use Google’s child-directed treatment and omit the iOS advertising identifier. Hoppibop disables Google’s publisher first-party ID. Where Google permits it, an eligible session may receive ads with restricted data use or Limited Ads. Your tracking choice does not affect the reward for completing an ad or your ability to play.</p>
       </section>
 
       <section aria-labelledby="other-services">
@@ -108,7 +108,8 @@
       <section aria-labelledby="children">
         <h2 id="children">Children's privacy and audience</h2>
         <p>Hoppibop is designed as a family-friendly game. Parents and guardians can use Apple’s family and device settings to manage purchases and access to features such as Game Center. For questions about a child’s information or to request its deletion where applicable, use the contact below.</p>
-        <p>Hoppibop does not knowingly ask users to submit names, email addresses, messages, photos, or other user-generated content to a Hoppibop-operated service. Parents or guardians with a privacy concern may use the contact information below.</p>
+        <p>Known under-13 players can receive contextual ads only after choosing to allow ads and receiving a current Google decision that no additional regional consent is required. Hoppibop pauses these ads when consent is required, including under the applicable Google consent flow for the EEA, UK, and Switzerland. It also pauses them when the App Store storefront or device region indicates Canada. This market check stays on your device and applies only to the known under-13 ad path. The ad choice is voluntary and does not supply legally required parental consent.</p>
+        <p>For child-directed ads, Google does not use personalization or remarketing and does not receive the iOS advertising identifier. Google can use limited information such as IP addresses and ad events for contextual delivery, aggregate reporting, and security. Hoppibop does not knowingly ask children to submit names, messages, or other user-generated content. Parents or guardians with a privacy concern may use the contact below.</p>
       </section>
 
       <section aria-labelledby="retention">
@@ -124,7 +125,7 @@
       <section aria-labelledby="choices">
         <h2 id="choices">Your privacy choices</h2>
         <ul>
-          <li>You can choose not to watch optional rewarded ads.</li>
+          <li>Rewarded ads are optional. Use <strong>Settings &gt; Turn Off Rewarded Ads</strong> to disable the offers for the session.</li>
           <li>You can change Hoppibop’s tracking permission at any time under Tracking in your device’s Privacy &amp; Security settings.</li>
           <li>Where available, use <strong>Settings &gt; Privacy Choices</strong> to change or withdraw advertising consent or use the applicable opt-out. Changes apply to future processing under the selected settings.</li>
           <li>You can manage Game Center through your Apple and device settings.</li>
